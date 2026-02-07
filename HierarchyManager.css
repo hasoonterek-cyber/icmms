@@ -1,0 +1,124 @@
+/* src/components/organization/HierarchyManager.css */
+.hierarchy-manager {
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+  font-family: 'Vazir', Arial, sans-serif;
+  direction: rtl;
+}
+
+.hierarchy-manager h3 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #3498db;
+}
+
+.hierarchy-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+.form-group select,
+.form-group input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: 'Vazir', Arial;
+  background: white;
+}
+
+.form-group select:focus,
+.form-group input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.btn-submit {
+  padding: 12px 24px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 15px;
+}
+
+.btn-submit:hover {
+  background: #27ae60;
+}
+
+.btn-submit:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.hierarchy-preview {
+  margin-top: 25px;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.hierarchy-preview h4 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.preview-structure {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.preview-item {
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border-right: 3px solid #3498db;
+}
+
+.preview-item strong {
+  color: #2c3e50;
+  margin-left: 10px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #7f8c8d;
+  font-size: 16px;
+}
+
+/* استایل برای گروه‌بندی dropdown */
+optgroup {
+  font-weight: bold;
+  color: #2c3e50;
+  background: #f8f9fa;
+}
+
+optgroup option {
+  font-weight: normal;
+  padding-right: 20px;
+  color: #34495e;
+}
